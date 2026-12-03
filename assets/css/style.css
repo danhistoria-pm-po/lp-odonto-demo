@@ -1,0 +1,14 @@
+/* Ajustes finos de suavidade e microinterações */
+html {
+  scroll-behavior: smooth;
+}
+
+.treatment-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.treatment-card:hover {
+  transform: translateY(-3px);
+  border-color: #99F6E4;
+  box-shadow: 0 12px 24px -10px rgba(15, 118, 110, 0.14);
+}

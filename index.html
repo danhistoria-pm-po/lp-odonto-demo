@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica Odontológica Sorriso Vale | Modelo Demonstrativo</title>
+  <meta name="description" content="Cuidado odontológico completo e acolhedor no Centro de Lorena. Agende sua avaliação pelo WhatsApp." />
+
+  <!-- Open Graph / WhatsApp Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Clínica Odontológica Sorriso Vale | Agendamento Rápido" />
+  <meta property="og:description" content="Modelo demonstrativo de Landing Page de alta conversão para clínicas odontológicas. Desenvolvido por Prisma Digital." />
+
+  <!-- Tipografia Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#F0FDFA',
+              100: '#CCFBF1',
+              600: '#0D9488',
+              700: '#0F766E',
+              800: '#115E59',
+              900: '#134E4A',
+            },
+            whatsapp: {
+              600: '#16A34A',
+              700: '#15803D',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-100 selection:text-brand-900">
+
+  <!-- Faixa Superior Discreta (Aviso Demonstrativo) -->
+  <div class="bg-brand-900 text-brand-50 text-xs py-2 px-4 text-center">
+    <span>Modelo Demonstrativo • Projeto Conceitual desenvolvido por </span>
+    <a href="https://danny.prismadigital.net.br" target="_blank" rel="noopener noreferrer" class="underline font-semibold hover:text-white">
+      Prisma Digital
+    </a>
+  </div>
+
+  <!-- Header Sticky -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <!-- Logo Tipográfico -->
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-brand-700 text-white flex items-center justify-center font-display font-bold text-lg shadow-sm">
+          SV
+        </div>
+        <div class="leading-tight">
+          <span class="font-display font-bold text-slate-900 text-base block">Sorriso Vale</span>
+          <span class="text-[11px] text-slate-500 block">Odontologia Integrada</span>
+        </div>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#tratamentos" class="hover:text-brand-700 transition-colors">Tratamentos</a>
+        <a href="#sobre" class="hover:text-brand-700 transition-colors">A Clínica</a>
+        <a href="#como-funciona" class="hover:text-brand-700 transition-colors">Atendimento</a>
+        <a href="#duvidas" class="hover:text-brand-700 transition-colors">Dúvidas</a>
+        <a href="#localizacao" class="hover:text-brand-700 transition-colors">Localização</a>
+      </nav>
+
+      <!-- CTA Header + Botão Mobile -->
+      <div class="flex items-center gap-2">
+        <button
+          type="button"
+          data-wa-message="Olá! Vi o site da Clínica Sorriso Vale e gostaria de agendar uma consulta de avaliação."
+          class="wa-trigger inline-flex items-center gap-2 bg-whatsapp-600 hover:bg-whatsapp-700 text-white text-xs sm:text-sm font-semibold px-3.5 sm:px-4 py-2.5 rounded-lg shadow-sm transition-all cursor-pointer"
+        >
+          <span>Agendar Consulta</span>
+        </button>
+
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Abrir menu"
+          class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100"
+        >
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-2 text-sm font-medium text-slate-700">
+      <a href="#tratamentos" class="mobile-link block py-2 hover:text-brand-700">Tratamentos</a>
+      <a href="#sobre" class="mobile-link block py-2 hover:text-brand-700">A Clínica</a>
+      <a href="#como-funciona" class="mobile-link block py-2 hover:text-brand-700">Como Funciona</a>
+      <a href="#duvidas" class="mobile-link block py-2 hover:text-brand-700">Perguntas Frequentes</a>
+      <a href="#localizacao" class="mobile-link block py-2 hover:text-brand-700">Localização e Horários</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Seção 1: Hero -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-brand-50/80 via-white to-slate-50 pt-10 pb-14 sm:pt-16 sm:pb-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Coluna Texto -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-brand-100/80 text-brand-800 text-xs font-semibold px-3 py-1.5 rounded-full">
+            <span class="w-2 h-2 rounded-full bg-brand-600"></span>
+            Atendimento Odontológico no Centro de Lorena – SP
+          </div>
+
+          <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[42px] text-slate-900 leading-tight tracking-tight">
+            Cuidado odontológico completo e acolhedor no Centro de Lorena.
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+            Avaliação individualizada, estrutura moderna e atendimento sem pressa para cuidar da saúde, da função e da estética do seu sorriso com transparência.
+          </p>
+
+          <!-- CTAs -->
+          <div class="flex flex-col sm:flex-row gap-3 pt-1">
+            <button
+              type="button"
+              data-wa-message="Olá! Gostaria de agendar uma avaliação na Clínica Sorriso Vale."
+              class="wa-trigger inline-flex items-center justify-center gap-2.5 bg-whatsapp-600 hover:bg-whatsapp-700 text-white font-semibold text-base px-6 py-3.5 rounded-xl shadow-md shadow-whatsapp-600/20 transition-all cursor-pointer"
+            >
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 005.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.85 9.85 0 01-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 012.9 7c0 5.46-4.44 9.89-9.88 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+              </svg>
+              <span>Agendar avaliação pelo WhatsApp</span>
+            </button>
+
+            <a
+              href="#tratamentos"
+              class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-700 font-semibold text-base transition-colors"
+            >
+              Conhecer tratamentos
+            </a>
+          </div>
+
+          <!-- Selos Informativos -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 text-xs sm:text-sm text-slate-600">
+            <div class="flex items-center gap-2 bg-white border border-slate-200/80 rounded-lg px-3 py-2.5">
+              <span class="text-brand-700 font-bold">✓</span>
+              <span>Atendimento com hora marcada</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white border border-slate-200/80 rounded-lg px-3 py-2.5">
+              <span class="text-brand-700 font-bold">✓</span>
+              <span>Ambiente climatizado</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white border border-slate-200/80 rounded-lg px-3 py-2.5">
+              <span class="text-brand-700 font-bold">✓</span>
+              <span>Fácil acesso no Centro</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna Visual / Cartão Demonstrativo com Foto Ilustrativa -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-lg shadow-slate-200/60 space-y-5">
+            <div class="relative aspect-[5/4] rounded-xl overflow-hidden bg-brand-900">
+              <img
+                src="assets/img/dentista-demo.jpg"
+                alt="Dr. Henrique Almeida em atendimento"
+                class="w-full h-full object-cover object-top"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-900/30 to-transparent"></div>
+
+              <div class="absolute top-3 left-3 right-3 flex items-center justify-between text-white">
+                <span class="text-[11px] uppercase tracking-wider bg-black/50 backdrop-blur-sm px-2.5 py-1 rounded-md font-medium">
+                  Consultório Modelo
+                </span>
+                <span class="text-[11px] bg-black/50 backdrop-blur-sm px-2 py-1 rounded-md text-slate-100">
+                  CRO-SP 00.000
+                </span>
+              </div>
+
+              <div class="absolute bottom-3 left-3 right-3 text-white flex items-end justify-between gap-2">
+                <div>
+                  <p class="font-display font-bold text-lg leading-tight">Dr. Henrique Almeida</p>
+                  <p class="text-xs text-slate-200">Cirurgião-Dentista • Reabilitação e Estética</p>
+                </div>
+                <span class="text-[10px] bg-black/60 text-slate-200 px-2 py-0.5 rounded shrink-0">
+                  Imagem meramente ilustrativa
+                </span>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="flex items-center justify-between text-sm border-b border-slate-100 pb-2.5">
+                <span class="text-slate-500">Horário de atendimento</span>
+                <span class="font-semibold text-slate-800">Seg a Sex • 08h às 18h</span>
+              </div>
+              <div class="flex items-center justify-between text-sm border-b border-slate-100 pb-2.5">
+                <span class="text-slate-500">Localização</span>
+                <span class="font-semibold text-slate-800">Centro, Lorena – SP</span>
+              </div>
+              <div class="flex items-center justify-between text-sm">
+                <span class="text-slate-500">Agendamento</span>
+                <span class="font-semibold text-whatsapp-700">Direto pelo WhatsApp</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 2: Tratamentos e Especialidades -->
+    <section id="tratamentos" class="py-16 sm:py-20 bg-white border-t border-slate-200/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl space-y-3 mb-12">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-700">Especialidades</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900">
+            Tratamentos planejados para cada etapa do seu sorriso
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base">
+            Selecione um tratamento abaixo para tirar dúvidas diretamente com a recepção pelo WhatsApp.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Card 1 -->
+          <article class="treatment-card bg-slate-50 border border-slate-200/90 rounded-2xl p-6 flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-800 flex items-center justify-center font-display font-bold text-lg">
+                01
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Implantes Dentários</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Reabilitação segura para reposição de dentes perdidos, devolvendo conforto na mastigação, estabilidade e naturalidade ao sorrir.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-wa-message="Olá! Gostaria de tirar uma dúvida sobre Implantes Dentários na Clínica Sorriso Vale."
+              class="wa-trigger mt-6 w-full inline-flex items-center justify-center gap-2 text-sm font-semibold text-brand-800 bg-white hover:bg-brand-700 hover:text-white border border-brand-200 py-2.5 px-4 rounded-xl transition-colors cursor-pointer"
+            >
+              Tirar dúvida sobre este tratamento
+            </button>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="treatment-card bg-slate-50 border border-slate-200/90 rounded-2xl p-6 flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-800 flex items-center justify-center font-display font-bold text-lg">
+                02
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Ortodontia e Alinhadores</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Correção do alinhamento dentário e da mordida com aparelhos convencionais modernos ou alinhadores estéticos transparentes.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-wa-message="Olá! Gostaria de tirar uma dúvida sobre Ortodontia e Alinhadores na Clínica Sorriso Vale."
+              class="wa-trigger mt-6 w-full inline-flex items-center justify-center gap-2 text-sm font-semibold text-brand-800 bg-white hover:bg-brand-700 hover:text-white border border-brand-200 py-2.5 px-4 rounded-xl transition-colors cursor-pointer"
+            >
+              Tirar dúvida sobre este tratamento
+            </button>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="treatment-card bg-slate-50 border border-slate-200/90 rounded-2xl p-6 flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-800 flex items-center justify-center font-display font-bold text-lg">
+                03
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Clareamento Dental</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Protocolos supervisionados em consultório ou moldeira personalizada para recuperar a luminosidade natural dos dentes com segurança.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-wa-message="Olá! Gostaria de tirar uma dúvida sobre Clareamento Dental na Clínica Sorriso Vale."
+              class="wa-trigger mt-6 w-full inline-flex items-center justify-center gap-2 text-sm font-semibold text-brand-800 bg-white hover:bg-brand-700 hover:text-white border border-brand-200 py-2.5 px-4 rounded-xl transition-colors cursor-pointer"
+            >
+              Tirar dúvida sobre este tratamento
+            </button>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="treatment-card bg-slate-50 border border-slate-200/90 rounded-2xl p-6 flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-800 flex items-center justify-center font-display font-bold text-lg">
+                04
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Lentes e Estética Dental</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Restaurações estéticas em resina e facetas planejadas para harmonizar formato, proporção e cor de maneira conservadora.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-wa-message="Olá! Gostaria de tirar uma dúvida sobre Lentes e Estética Dental na Clínica Sorriso Vale."
+              class="wa-trigger mt-6 w-full inline-flex items-center justify-center gap-2 text-sm font-semibold text-brand-800 bg-white hover:bg-brand-700 hover:text-white border border-brand-200 py-2.5 px-4 rounded-xl transition-colors cursor-pointer"
+            >
+              Tirar dúvida sobre este tratamento
+            </button>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="treatment-card bg-slate-50 border border-slate-200/90 rounded-2xl p-6 flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-800 flex items-center justify-center font-display font-bold text-lg">
+                05
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Clínica Geral e Prevenção</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Profilaxia (limpeza), raspagem, restaurações e acompanhamento preventivo periódico para evitar problemas futuros.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-wa-message="Olá! Gostaria de agendar uma consulta de Clínica Geral e Prevenção na Clínica Sorriso Vale."
+              class="wa-trigger mt-6 w-full inline-flex items-center justify-center gap-2 text-sm font-semibold text-brand-800 bg-white hover:bg-brand-700 hover:text-white border border-brand-200 py-2.5 px-4 rounded-xl transition-colors cursor-pointer"
+            >
+              Tirar dúvida sobre este tratamento
+            </button>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="treatment-card bg-slate-50 border border-slate-200/90 rounded-2xl p-6 flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl bg-brand-100 text-brand-800 flex items-center justify-center font-display font-bold text-lg">
+                06
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Endodontia (Canal)</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Tratamento endodôntico com recursos modernos para alívio da dor, preservação do dente natural e recuperação rápida.
+              </p>
+            </div>
+            <button
+              type="button"
+              data-wa-message="Olá! Gostaria de tirar uma dúvida sobre Endodontia (Canal) na Clínica Sorriso Vale."
+              class="wa-trigger mt-6 w-full inline-flex items-center justify-center gap-2 text-sm font-semibold text-brand-800 bg-white hover:bg-brand-700 hover:text-white border border-brand-200 py-2.5 px-4 rounded-xl transition-colors cursor-pointer"
+            >
+              Tirar dúvida sobre este tratamento
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 3: Sobre a Clínica e Diferenciais -->
+    <section id="sobre" class="py-16 sm:py-20 bg-slate-50 border-t border-slate-200/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Foto Ilustrativa da Clínica / Profissional -->
+        <div class="lg:col-span-5">
+          <figure class="space-y-2">
+            <div class="relative aspect-[4/3] sm:aspect-square rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-100">
+              <img
+                src="assets/img/consultorio-demo.jpg""
+                alt="Consultório odontológico moderno"
+                class="w-full h-full object-cover"
+              />
+              <span class="absolute bottom-3 right-3 text-[11px] bg-slate-900/75 text-white px-2.5 py-1 rounded-md backdrop-blur-sm">
+                Imagem meramente ilustrativa
+              </span>
+            </div>
+          </figure>
+        </div>
+
+        <!-- Conteúdo Institucional -->
+        <div class="lg:col-span-7 space-y-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-700">Sobre o Atendimento</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900">
+            Atendimento humanizado, rigor em biossegurança e explicação clara em cada etapa
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            A Clínica Sorriso Vale foi idealizada para oferecer uma experiência tranquila desde o primeiro contato no WhatsApp até o acompanhamento pós-tratamento. Aqui, cada paciente recebe diagnóstico detalhado e alternativas apresentadas com total clareza antes de iniciar qualquer procedimento.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="bg-white p-4 rounded-xl border border-slate-200/80 space-y-1">
+              <h3 class="font-display font-bold text-slate-900 text-sm">Planejamento Transparente</h3>
+              <p class="text-xs text-slate-600">Etapas, prazos e valores explicados de forma objetiva na avaliação.</p>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-slate-200/80 space-y-1">
+              <h3 class="font-display font-bold text-slate-900 text-sm">Protocolos de Biossegurança</h3>
+              <p class="text-xs text-slate-600">Esterilização rigorosa e ambiente preparado para sua segurança.</p>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-slate-200/80 space-y-1">
+              <h3 class="font-display font-bold text-slate-900 text-sm">Pontualidade na Agenda</h3>
+              <p class="text-xs text-slate-600">Consultas organizadas para respeitar o seu tempo no dia a dia.</p>
+            </div>
+            <div class="bg-white p-4 rounded-xl border border-slate-200/80 space-y-1">
+              <h3 class="font-display font-bold text-slate-900 text-sm">Suporte Direto no WhatsApp</h3>
+              <p class="text-xs text-slate-600">Canal rápido para agendamentos, confirmações e orientações.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 4: Como Funciona o Primeiro Atendimento -->
+    <section id="como-funciona" class="py-16 sm:py-20 bg-brand-900 text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl space-y-3 mb-12">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-100">Passo a Passo</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl">
+            Como funciona sua primeira consulta
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-brand-800/70 border border-brand-700 rounded-2xl p-6 space-y-3">
+            <span class="inline-block text-xs font-bold bg-brand-600 text-white px-2.5 py-1 rounded-md">Passo 1</span>
+            <h3 class="font-display font-bold text-lg">Contato pelo WhatsApp</h3>
+            <p class="text-sm text-brand-100 leading-relaxed">
+              Você envia uma mensagem rápida, informa sua necessidade e escolhe o melhor horário com nossa equipe.
+            </p>
+          </div>
+
+          <div class="bg-brand-800/70 border border-brand-700 rounded-2xl p-6 space-y-3">
+            <span class="inline-block text-xs font-bold bg-brand-600 text-white px-2.5 py-1 rounded-md">Passo 2</span>
+            <h3 class="font-display font-bold text-lg">Avaliação no Consultório</h3>
+            <p class="text-sm text-brand-100 leading-relaxed">
+              Realizamos uma avaliação clínica cuidadosa no Centro de Lorena para entender suas expectativas e saúde bucal.
+            </p>
+          </div>
+
+          <div class="bg-brand-800/70 border border-brand-700 rounded-2xl p-6 space-y-3">
+            <span class="inline-block text-xs font-bold bg-brand-600 text-white px-2.5 py-1 rounded-md">Passo 3</span>
+            <h3 class="font-display font-bold text-lg">Plano de Tratamento Claro</h3>
+            <p class="text-sm text-brand-100 leading-relaxed">
+              Apresentamos as opções indicadas e as condições de pagamento com total transparência para você decidir com calma.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 5: Perguntas Frequentes (FAQ) -->
+    <section id="duvidas" class="py-16 sm:py-20 bg-white border-t border-slate-200/70">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6">
+        <div class="text-center space-y-3 mb-10">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-700">Dúvidas Comuns</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900">
+            Perguntas Frequentes
+          </h2>
+        </div>
+
+        <div class="space-y-3" id="faq-list">
+          <!-- Item 1 -->
+          <div class="faq-item border border-slate-200 rounded-xl overflow-hidden">
+            <button type="button" class="faq-btn w-full flex items-center justify-between px-5 py-4 text-left font-display font-semibold text-slate-900 text-sm sm:text-base hover:bg-slate-50 cursor-pointer">
+              <span>Vocês atendem convênios ou apenas particular?</span>
+              <span class="faq-icon text-brand-700 font-bold text-lg transition-transform">+</span>
+            </button>
+            <div class="faq-content hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+              Realizamos atendimentos particulares com condições facilitadas e emitimos documentação completa para solicitação de reembolso junto ao seu plano, quando aplicável. Entre em contato pelo WhatsApp para verificar os convênios credenciados.
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="faq-item border border-slate-200 rounded-xl overflow-hidden">
+            <button type="button" class="faq-btn w-full flex items-center justify-between px-5 py-4 text-left font-display font-semibold text-slate-900 text-sm sm:text-base hover:bg-slate-50 cursor-pointer">
+              <span>Como funciona a primeira consulta de avaliação?</span>
+              <span class="faq-icon text-brand-700 font-bold text-lg transition-transform">+</span>
+            </button>
+            <div class="faq-content hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+              Na primeira consulta, ouvimos suas queixas ou objetivos estéticos, realizamos o exame clínico completo e montamos um planejamento detalhado com todas as etapas recomendadas.
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="faq-item border border-slate-200 rounded-xl overflow-hidden">
+            <button type="button" class="faq-btn w-full flex items-center justify-between px-5 py-4 text-left font-display font-semibold text-slate-900 text-sm sm:text-base hover:bg-slate-50 cursor-pointer">
+              <span>Onde a clínica está localizada e quais são os horários?</span>
+              <span class="faq-icon text-brand-700 font-bold text-lg transition-transform">+</span>
+            </button>
+            <div class="faq-content hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+              Estamos localizados no Centro de Lorena – SP, com atendimento de segunda a sexta-feira, das 08h às 18h, mediante agendamento prévio pelo WhatsApp.
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="faq-item border border-slate-200 rounded-xl overflow-hidden">
+            <button type="button" class="faq-btn w-full flex items-center justify-between px-5 py-4 text-left font-display font-semibold text-slate-900 text-sm sm:text-base hover:bg-slate-50 cursor-pointer">
+              <span>Como faço para remarcar ou tirar dúvidas antes da consulta?</span>
+              <span class="faq-icon text-brand-700 font-bold text-lg transition-transform">+</span>
+            </button>
+            <div class="faq-content hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+              Basta chamar nossa equipe diretamente pelo WhatsApp. Pedimos apenas que eventuais remarcações sejam avisadas com pelo menos 24 horas de antecedência.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 6: Localização, Horários e Contato -->
+    <section id="localizacao" class="py-16 sm:py-20 bg-slate-50 border-t border-slate-200/70">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-6 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-700">Onde Estamos</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900">
+              Agende sua visita no Centro de Lorena
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Fácil acesso para quem mora ou trabalha em Lorena e cidades vizinhas do Vale do Paraíba.
+            </p>
+
+            <ul class="space-y-3 text-sm text-slate-700 pt-2">
+              <li><strong class="text-slate-900">Endereço (Modelo):</strong> Rua Principal, 250 – Sala 04, Centro, Lorena – SP</li>
+              <li><strong class="text-slate-900">Horário:</strong> Segunda a Sexta, das 08h00 às 18h00</li>
+              <li><strong class="text-slate-900">WhatsApp:</strong> (12) 98141-1069 (Canal Demonstrativo)</li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <button
+              type="button"
+              data-wa-message="Olá! Gostaria de agendar um horário na Clínica Sorriso Vale."
+              class="wa-trigger inline-flex items-center justify-center gap-2 bg-whatsapp-600 hover:bg-whatsapp-700 text-white font-semibold text-sm px-5 py-3 rounded-xl transition-colors cursor-pointer"
+            >
+              Agendar pelo WhatsApp
+            </button>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Centro+Lorena+SP"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 border border-slate-300 hover:bg-slate-50 text-slate-700 font-semibold text-sm px-5 py-3 rounded-xl transition-colors"
+            >
+              Abrir rota no Google Maps
+            </a>
+          </div>
+        </div>
+
+        <!-- Bloco Mapa Conceitual -->
+        <div class="lg:col-span-6 bg-brand-50 border border-brand-200 rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+          <div class="space-y-2">
+            <span class="text-xs font-semibold text-brand-800 uppercase tracking-wider">Integração Local</span>
+            <h3 class="font-display font-bold text-xl text-slate-900">
+              Pronta para conectar ao Perfil da Clínica no Google Maps
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Quando um paciente encontra sua clínica no Google e clica em <strong>"Website"</strong>, ele cai direto nesta página otimizada para celular e agenda pelo WhatsApp com um toque.
+            </p>
+          </div>
+
+          <div class="mt-6 bg-white rounded-xl border border-brand-100 p-4 space-y-2">
+            <p class="text-xs font-semibold text-slate-500 uppercase">Quer uma página assim para a sua clínica?</p>
+            <p class="text-sm text-slate-800">
+              Este é um modelo demonstrativo criado por <strong>Danny Bustamante (Prisma Digital)</strong> em Lorena – SP.
+            </p>
+            <a
+              href="https://danny.prismadigital.net.br"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block text-sm font-semibold text-brand-700 hover:text-brand-900 underline pt-1"
+            >
+              Conhecer planos e portfólio →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+ <!-- Rodapé -->
+  <footer class="bg-slate-900 text-slate-300 pt-10 pb-24 sm:py-10 px-4 sm:px-6 text-sm">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="space-y-1">
+        <p class="font-display font-bold text-white text-base">Clínica Odontológica Sorriso Vale</p>
+        <p class="text-xs text-slate-400">Responsável Técnico Fictício: Dr. Henrique Almeida • CRO-SP 00.000 • Lorena – SP</p>
+      </div>
+
+      <div class="text-xs text-slate-400 md:text-right space-y-1">
+        <p class="text-slate-200 font-medium">Modelo Demonstrativo • Projeto Conceitual</p>
+        <p>
+          Desenvolvido por
+          <a href="https://danny.prismadigital.net.br" target="_blank" rel="noopener noreferrer" class="text-brand-100 underline hover:text-white">
+            Prisma Digital (danny.prismadigital.net.br)
+          </a>
+        </p>
+      </div>
+    </div>
+  </footer>
